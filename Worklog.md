@@ -1,6 +1,3 @@
-
-***
-#171113 React component 적용과정
 react 반영과정
 react, react-dom local 설치
 
@@ -44,3 +41,18 @@ module.exports = {
         ]
     }
 };
+
+
+* 바벨로 server쪽 스크립트도 ES6에서 컴파일 할 수 있군. 근데 이쪽은 node가 해줄텐데 못해주나? 그래서 babel-node 플러그인이 필요한건가?
+
+webpack build가 안되서 babel-cli을 global 설치
+babel-preset-es2015는 local 설치
+
+바벨-jsx 플러그인 npm install --save-dev babel-plugin-transform-react-jsx
+여기까지 babel jsx 컴파일 성공
+
+babel-preset-react local 설치
+
+.babelrc에서 plugin 제거하니까 bundling 성공함. 이제 이걸로 material-ui 작업해보자
+
+react-hot-loader를 통해서 변경된 component만 불러올 수 있게 나중에 해보자.
