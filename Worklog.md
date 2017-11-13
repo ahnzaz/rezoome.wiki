@@ -56,3 +56,13 @@ babel-preset-react local 설치
 .babelrc에서 plugin 제거하니까 bundling 성공함. 이제 이걸로 material-ui 작업해보자
 
 react-hot-loader를 통해서 변경된 component만 불러올 수 있게 나중에 해보자.
+
+
+여기서부터 material-ui 셋업과정
+
+roboto font install - 모르겠다
+
+babel stage-1 preset이 필요하다고 해서 로컬 설치
+material-ui 설치
+
+
