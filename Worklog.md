@@ -1,6 +1,21 @@
 
 ***
 #171113 React component 적용과정
+react 반영과정
+react, react-dom local 설치
+
+babel-cli  local 설치
+바벨 설치는 끝. babelrc configuration 설치 필요
+
+babel-preset-react babel-preset-env 설치
+webpack 설치
+
+# .babelrc
+
+{
+    "presets": ["es2015"]
+}
+
 # webpack.config.js
 
 module.exports = {
